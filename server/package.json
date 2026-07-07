@@ -11,10 +11,11 @@
   "license": "ISC",
   "dependencies": {
     "express": "^5.2.1",
+    "mongoose": "^9.5.0",
     "nodemon": "^3.1.14",
     "socket.io": "^4.8.3",
     "ws": "^8.20.0",
-    "y-websocket": "^3.0.0",
+    "y-websocket": "^1.4.5",
     "yjs": "^13.6.30"
   }
 }
